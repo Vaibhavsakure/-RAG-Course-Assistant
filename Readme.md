@@ -1,6 +1,7 @@
 # WhereTFIsThatTopic AI 🔍🎯
 
 An AI-powered teaching assistant that finds exactly **where** a topic is taught in your course videos — down to the exact video number and timestamp.
+<img width="1124" height="901" alt="image" src="https://github.com/user-attachments/assets/8fbd092c-d985-4158-97c0-9eebb38a6fbd" />
 
 Built using **RAG (Retrieval-Augmented Generation)** with local LLMs via Ollama.
 
