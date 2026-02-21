@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.env
+
+# Large data files (not needed in repo)
+embedding.joblib
+embeddings.pkl
+*.mp3
+*.mp4
+*.mkv
+*.avi
+*.wav
+
+# Directories with generated/large data
+audio/
+audios/
+video/
+jsons/
+whisper/
+
+# Output files
+output.json
+chunks_metadata.csv
+response.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+unused/

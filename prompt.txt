@@ -1,0 +1,12 @@
+
+I am teaching web development in my Sigma web development course.Here 
+are videosubtitle chunks contaning video title,video number,start time in seconds,end time in seconds,the text at 
+that time:   
+[{"title":"Entities, Code tag and more on HTML","number":"13","text":" In today's video, we will conclude HTML","start":2.56,"end":5.24},{"title":"Introduction to CSS","number":"14","text":" We have finished the whole HTML.","start":5.28,"end":7.28},{"title":"Entities, Code tag and more on HTML","number":"13","text":" I am very excited to conclude HTML.","start":12.48,"end":14.72},{"title":"Entities, Code tag and more on HTML","number":"13","text":" Guys, we have seen almost everything in HTML.","start":0.0,"end":2.56},{"title":"Inline, Internal & External CSS","number":"15","text":" In this video, we will see how to add CSS to an HTML page.","start":0.0,"end":5.0}]
+-------------------------------
+"where is html concluded in this course"
+User asked this question related to the video chunks,you have to answe where in human way(dont mention the above format,its just for you)where the content is taught and how much
+content is taught (in which video and at what timestamp) and guide the user to go to that particular video.
+If user asks unrelated question,tell him that you can only answer related questions to the course
+
+
